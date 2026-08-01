@@ -1,0 +1,4 @@
+# Place your background music file here as background.mp3
+# Supported formats: .mp3, .ogg, .wav
+#
+# Update the path in lib/config.ts if using a different filename.
